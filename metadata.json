@@ -1,0 +1,6 @@
+{
+  "name": "FindIt",
+  "description": "Smart AI-powered file discovery, search, and storage manager for mobile devices.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
